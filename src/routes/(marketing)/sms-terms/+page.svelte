@@ -16,7 +16,7 @@
       SMS / Mobile Messaging Terms &amp; Conditions
     </h1>
     <p class="text-sm text-base-content/60 mb-8">
-      Buoy-Fish, Inc. (buoy.fish) &mdash; Effective date: July 22, 2026
+      Buoy-Fish, Inc. (buoy.fish) &mdash; Effective date: December 9, 2026
     </p>
 
     <div class="prose max-w-none">
@@ -38,7 +38,18 @@
         </li>
         <li>
           <strong>Account and service notifications</strong> related to your Buoy.Fish
-          account.
+          account, including an invitation to join your organization&rsquo;s account
+          when it was set up with your mobile number.
+        </li>
+        <li>
+          <strong>Lost-gear alerts</strong>: one text when a unit you marked
+          lost (or were told was lost) reports a position, with a link to where
+          it is. Sent only if you ticked &ldquo;Text me&rdquo; for that unit.
+        </li>
+        <li>
+          <strong>Gateway outage alerts</strong>: a text when a gateway you
+          installed goes offline in its first weeks, for installers who agreed
+          to receive them.
         </li>
         <li>
           <strong>Customer care messages</strong> replying to inquiries you send
@@ -64,6 +75,16 @@
           out, HELP for help.&rdquo;
         </li>
         <li>
+          &ldquo;Buoy.Fish: Your buoy Rudder Fishing Swordfish reported a
+          position: https://app.buoy.fish/a/lost/&hellip; 27.16610,
+          -114.43020&rdquo;
+        </li>
+        <li>
+          &ldquo;Buoy.Fish: your gateway Punta Abreojos 2 is offline since Dec
+          9, 8:00 AM, 3 days after install. 4 buoys can&rsquo;t report. Reply
+          STOP to stop these texts.&rdquo;
+        </li>
+        <li>
           &ldquo;Buoy.Fish: Your account email address was changed. If this
           wasn&rsquo;t you, contact support@buoy.fish. Reply STOP to opt out,
           HELP for help.&rdquo;
@@ -83,7 +104,35 @@
           signing up for or signing in to your account at
           <a href="https://app.buoy.fish">app.buoy.fish</a>.
         </li>
+        <li>
+          For lost-gear alerts: ticking &ldquo;Text me when it reports a
+          position&rdquo; when you mark a unit lost, or on the lost-unit notice
+          in your dashboard. The box is optional and never pre-checked, and it
+          states that you will receive one text, that message and data rates may
+          apply, and how to reply STOP or HELP. A new number is confirmed by a
+          one-time code first.
+        </li>
+        <li>
+          For gateway outage alerts: answering yes when we ask you by email, or
+          telling a Buoy.Fish team member that you want them, which we record
+          with the date.
+        </li>
       </ul>
+      <figure>
+        <img
+          src="/images/sms-opt-in/lost-unit-card.png"
+          alt="The Mark-as-lost card with the optional &ldquo;Text me when it reports a position&rdquo; checkbox and its disclosure"
+          width="448"
+          height="596"
+        />
+        <img
+          src="/images/sms-opt-in/lost-unit-banner.png"
+          alt="The lost-unit notice with the optional &ldquo;Text me&rdquo; checkbox and its disclosure"
+          width="1216"
+          height="306"
+        />
+        <figcaption>Where you opt in to a lost-gear alert.</figcaption>
+      </figure>
       <p>
         <strong>
           Consent to receive text messages is not a condition of any purchase
@@ -95,8 +144,10 @@
       <h2>4. Message frequency</h2>
       <p>
         <strong>Message frequency varies.</strong> Verification codes are sent only
-        when you request them. Account notifications and customer care messages are
-        occasional and depend on your account activity and inquiries.
+        when you request them. A lost-gear alert is one text per unit you ask about.
+        Gateway outage alerts are sent only while a gateway is offline. Account notifications
+        and customer care messages are occasional and depend on your account activity
+        and inquiries.
       </p>
 
       <h2>5. Cost</h2>
