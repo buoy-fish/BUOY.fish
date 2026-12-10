@@ -48,8 +48,8 @@
         </li>
         <li>
           <strong>Gateway outage alerts</strong>: a text when a gateway you
-          installed or manage goes offline, for gateway installers and operators
-          who agreed to receive them.
+          installed goes offline in its first weeks, for installers who agreed
+          to receive them.
         </li>
         <li>
           <strong>Customer care messages</strong> replying to inquiries you send
